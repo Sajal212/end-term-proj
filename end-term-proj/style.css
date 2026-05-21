@@ -24,6 +24,12 @@ body{
     -webkit-font-smoothing:antialiased;
 }
 
+img{
+    max-width:100%;
+    height:auto;
+    display:block;
+}
+
 /* ===== HEADINGS ===== */
 
 h1,h2,h3,h4,h5,h6{
@@ -116,10 +122,17 @@ p{
     letter-spacing:0.3px;
 }
 
+nav{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
 nav a{
     text-decoration:none;
     color:white;
-    margin:0 16px;
+    margin:0 10px;
     font-size:16px;
     font-weight:500;
     position:relative;
@@ -144,6 +157,7 @@ nav a:hover::after{
     display:flex;
     align-items:center;
     gap:12px;
+    flex-wrap:wrap;
 }
 
 /* ===== BUTTONS ===== */
@@ -207,7 +221,7 @@ nav a:hover::after{
 /* ===== HERO ===== */
 
 .hero{
-    min-height:100vh;
+    min-height:100svh;
     background:
     linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
     url('images/hero.jpg') center/cover no-repeat;
@@ -215,7 +229,7 @@ nav a:hover::after{
     justify-content:center;
     align-items:center;
     text-align:center;
-    padding:40px;
+    padding:40px 20px;
 }
 
 .hero-content{
@@ -224,7 +238,7 @@ nav a:hover::after{
 
 .hero h1{
     color:white;
-    font-size:72px;
+    font-size:clamp(36px,8vw,72px);
     font-weight:800;
 }
 
@@ -843,10 +857,6 @@ footer p{
         font-size:22px;
     }
 
-    .hero h1{
-        font-size:48px;
-    }
-
     .hero p{
         font-size:18px;
     }
@@ -858,9 +868,8 @@ footer p{
     }
 
     nav{
-        display:flex;
-        flex-wrap:wrap;
         justify-content:center;
+        gap:12px;
     }
 
     .contact-container{
@@ -870,6 +879,10 @@ footer p{
     .contact-left,
     .contact-right{
         width:100%;
+    }
+
+    .contact-right{
+        padding:25px;
     }
 
     .cart-panel,
@@ -886,6 +899,22 @@ footer p{
     .card{
         width:100%;
         max-width:340px;
+    }
+
+    .cart-btn,
+    .chat-toggle-btn,
+    .side-btn{
+        right:15px;
+        padding:12px 18px;
+        font-size:14px;
+    }
+
+    .chat-toggle-btn{
+        bottom:80px;
+    }
+
+    .side-btn{
+        bottom:140px;
     }
 
 }
